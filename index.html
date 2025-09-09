@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lomake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Rekisteröitymislomake</h1>
+  <h3>Siirry kentästä toiseen tab-näppäimellä</h3>
+
+  <form id="lomake">
+    <div>
+      <label for="userid">Käyttäjä ID:</label>
+      <input type="text" id="userid" name="userid">
+      <span class="error" id="useridError"></span>
+    </div>
+
+    <div>
+      <label for="salasana">Salasana:</label>
+      <input type="password" id="salasana" name="salasana">
+      <span class="error" id="salasanaError"></span>
+    </div>
+
+    <div>
+      <label for="nimi">Nimi:</label>
+      <input type="text" id="nimi" name="nimi">
+      <span class="error" id="nimiError"></span>
+    </div>
+
+    <div>
+      <label for="osoite">Osoite:</label>
+      <input type="text" id="osoite" name="osoite">
+      <span class="error" id="osoiteError"></span>
+    </div>
+
+    <div>
+      <label for="maa">Maa:</label>
+      <select id="maa" name="maa">
+        <option value="" selected disabled>(Valitse maa)</option>
+        <option value="fi">Suomi</option>
+        <option value="se">Ruotsi</option>
+        <option value="en">Englanti</option>
+        <option value="uu">Uurainen</option>
+      </select>
+      <span class="error" id="maaError"></span>
+    </div>
+
+    <div>
+      <label for="postinumero">Postinumero:</label>
+      <input type="text" id="postinumero" name="postinumero">
+      <span class="error" id="pnumeroError"></span>
+    </div>
+
+    <div>
+      <label for="email">Sähköposti:</label>
+      <input type="text" id="email" name="email">
+      <span class="error" id="emailError"></span>
+    </div>
+
+    <div>
+      <label>Sukupuoli:</label>
+      <label class="radio"><input type="radio" name="spuoli" value="mies" id="spuoli_mies"> Mies</label>
+      <label class="radio"><input type="radio" name="spuoli" value="nainen" id="spuoli_nainen"> Nainen</label>
+      <label class="radio"><input type="radio" name="spuoli" value="muu" id="spuoli_muu"> Jokin muu</label>
+      <span class="error" id="spuoliError"></span>
+    </div>
+
+    <div>
+      <label>Kieli:</label>
+      <label class="check">
+        <input type="checkbox" name="kieli" value="suomi" id="suomi" class="kieliCheck"> Suomi
+      </label>
+      <label class="check">
+        <input type="checkbox" name="kieli" value="muu" id="muu" class="kieliCheck"> Muu
+      </label>
+      <span class="error" id="kieliError"></span>
+    </div>
+
+    <div>
+      <label for="lisa">Lisätietoja:</label>
+      <textarea id="lisa" name="lisa" placeholder="Kirjoita tähän lisätietoja..."></textarea>
+    </div>
+
+    <button type="submit" id="laheta">Lähetä</button>
+  </form>
+
+  <div id="onnistuiViesti"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
